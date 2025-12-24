@@ -1,0 +1,5 @@
+Generate a playwrite test for the following senario.
+1. Do run test in chrome browser alone.
+2. Navigate to https://www.amazon.in/.
+3. Search for 'Blending Stumps'
+4. Verify the 'Art Paper Blending Stumps for Charcoal Graphite Pastel Pencils Color Landscape Portrait'
