@@ -1,0 +1,9 @@
+api test case:
+
+Generate Playwright API test for the following scenario.
+1. Define the API end point URL:http://fakestoreapi.com/products/1
+2. send a GET request to the endpoint 
+3. verify the response status is 200
+4. Validate the response contains these keys: 'id', 'title', 'price', 'category' and 'description'
+5. Optinally validate the data types using a JSON Schema (Ajv).
+6. Log the product title and price to the console.
